@@ -12,6 +12,7 @@ The goal for the course is to give full overview of the JavaScript development (
 
 ## 1. Hello world
 - [x] Project creation and hello world server side
+- [ ] Collaboration on project - git flow
 - [ ] Understanding closure and async nature of JS
 - [ ] Making requests to DB, making requests to http api
 - [ ] Introduce callback hell
@@ -27,7 +28,6 @@ The goal for the course is to give full overview of the JavaScript development (
 - [ ] Hello world React app
 
  
-
 
 
 
