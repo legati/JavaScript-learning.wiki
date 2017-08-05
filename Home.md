@@ -14,11 +14,11 @@ The goal for the course is to give full overview of the JavaScript development (
 - [x] Project creation and hello world server side
 - [ ] Collaboration on project - git flow
 - [ ] package.json overview
-- [ ] Understanding closure and async nature of JS
+- [ ] Understanding closure and async nature of JS (setTimeout example)
 - [ ] Making requests to DB, making requests to http api
 - [ ] Introduce callback hell
 - [ ] Fix callback hell using promises
-- [ ] Use async/await and ES7
+- [ ] Use async/await and ES7 (var, let, arrow functions)
 - [ ] Move to TypeScript
 ## 2. HTTP API how to
 - [ ] REST API overview. Stateless server.
