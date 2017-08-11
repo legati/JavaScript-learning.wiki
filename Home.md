@@ -14,7 +14,7 @@ The goal for the course is to give full overview of the JavaScript development (
 - [x] Project creation and hello world server side
 - [ ] Collaboration on project - git flow
 - [ ] package.json overview
-- [ ] Understanding closure and async nature of JS (setTimeout example)
+- [x] Understanding closure and async nature of JS (setTimeout example)
 - [ ] Making requests to DB, making requests to http api
 - [ ] Introduce callback hell
 - [ ] Fix callback hell using promises
